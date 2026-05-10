@@ -1,0 +1,256 @@
+input {
+  border: none;       /* Border hatane ke liye */
+  outline: none;      /* Click karne par aane wali blue line hatane ke liye */
+  background: none;   /* Background color hatane ke liye */
+  margin-right: 200px;
+}
+.face{
+    height: 30px;
+    margin-top: 24px;
+    /* padding-left: 30px; */
+    object-fit: cover;
+    box-sizing: border-box;
+    border-radius: 50%;
+    margin-left: 50px;
+}
+.drop{
+    padding-top: 60px;
+}
+.clr{
+        color: #9C9F8B;
+}
+.box{
+    margin: 50px 30px;
+
+
+}
+.home{
+    /* height: 50px;
+    width: 50px; */
+    /* border-radius: 5px; */
+    background: linear-gradient(to right, #da8cff, #9a55ff) !important;
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    text-align: center;
+    box-shadow: 0px 3px 8.3px 0.7px rgba(163, 93, 255, 0.35);
+    color: #343A40;
+    font-weight: bold;
+    font-size: 1.125rem;
+    margin-bottom: 0;
+    font-family: "ubuntu-medium", sans-serif;
+    text-align: center;
+    
+}
+.dash{
+    letter-spacing: 1px;
+    font-size: 17px;
+    padding-left: 5px;
+}
+.test{
+    padding-left: 40px;   
+}
+.icon{
+    color: #da8cff
+}
+/* .box3{
+    min-height: 200px;
+    width: 250px;
+    background-color: plum;
+    background-image: url("/img2.png");
+    padding-left: 30px;
+    box-sizing: border-box;
+    background:  linear-gradient(to right, #ffbf96, #fe7096);
+} */
+/* .para{
+    padding-top: 30px;
+} */
+
+.orders-card {
+  width: 320px;
+  height: 220px;
+  background: linear-gradient(135deg, #90ccf4 0%, #4facfe 50%, #00f2fe 100%);
+  border-radius: 12px;
+  padding: 25px;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  float: left;
+  gap: 10px;
+}
+
+.card-content {
+  position: relative;
+  z-index: 5;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 300;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.count {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 15px 0;
+  letter-spacing: 1px;
+}
+
+.status {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+/* Background Design Circles */
+.shape {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  
+}
+
+.shape-1 {
+  width: 180px;
+  height: 180px;
+  top: -20px;
+  right: -40px;
+}
+
+.shape-2 {
+  width: 220px;
+  height: 220px;
+  bottom: -90px;
+  right: -20px;
+}
+
+/* card ===>  2 */
+.sales-card {
+  width: 300px;
+  height: 220px;
+  background: linear-gradient(135deg, #ffc3a0 0%, #ffafbd 50%, #ff7eb3 100%);
+  border-radius: 15px;
+  padding: 25px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden; /* Circles ko card ke bahar dikhne se rokne ke liye */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  float: left;
+  margin-left: 14px;
+}
+
+.card-content {
+  position: relative;
+  z-index: 2; /* Content circles ke upar rahega */
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.amount {
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.stats {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 15px;
+}
+
+/* Background Circles Design */
+.circle {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+}
+
+.circle-1 {
+  width: 200px;
+  height: 200px;
+  top: -50px;
+  right: -50px;
+}
+
+.circle-2 {
+  width: 150px;
+  height: 150px;
+  bottom: -40px;
+  right: 10px;
+}
+
+/* Card Base Styling */
+.stat-card {
+  position: relative;
+  overflow: hidden; /* Circles ko card ke andar rakhne ke liye */
+  border-radius: 10px;
+  min-height: 200px;
+  z-index: 1;
+}
+
+.para2{
+    padding-left: 200px;
+}
+.heading{
+  font-family: "ubuntu-medium", sans-serif;
+  font-weight: bold;
+}
+.ring{
+  height: 20px;
+  width: 20px;
+  color: #9c9fa6;
+  background-color: #da8cff;
+  border-radius: 50%;
+  float: left;
+  margin-right: 20px;
+}
+.ring2{
+  height: 20px;
+  width: 20px;
+  color: #9c9fa6;
+  background-color: #36d7e8;
+  border-radius: 50%;
+  float: left;
+  margin-left: 30px;
+  margin-right: 20px;
+}
+.ring3{
+  height: 20px;
+  width: 20px;
+  color: #9c9fa6;
+  background-color: #ffbf96;
+  border-radius: 50%;
+  float: left;
+  margin-left: 30px;
+  margin-right: 20px;
+}

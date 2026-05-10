@@ -1,0 +1,110 @@
+.face2{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.name{
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+    line-height: 30px;
+    color: white;
+    background-color: #16cfb3;
+}
+.box-4{
+    margin: 15px 25px;
+}
+.name2{
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+    line-height: 30px;
+    color: white;
+    background-color: #fed504;
+}
+
+.name3{
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+    line-height: 30px;
+    color: white;
+    background-color: #1587e2;
+}
+.name4{
+    height: 30px;
+    width: 60px;
+    text-align: center;
+    border-radius: 5px;
+    line-height: 30px;
+    color: white;
+    background-color: #ff9c96;
+}
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Background image set karein */
+  background: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b') no-repeat center center/cover;
+}
+
+.login-card {
+  background: rgba(29, 38, 48, 0.7); /* Transparent Dark Blue/Grey */
+  padding: 50px 40px;
+  border-radius: 30px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px); /* Glass effect ke liye */
+}
+
+.login-title {
+  color: white;
+  margin-bottom: 40px;
+  text-decoration: underline;
+  letter-spacing: 2px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-field {
+  padding: 12px 20px;
+  border-radius: 25px; /* Pill shape */
+  border: none;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  outline: none;
+}
+
+.input-field::placeholder {
+  color: #ccc;
+}
+
+.login-btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: #102a43; /* Dark button color */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #243b53;
+}
+
+/* .dash2{
+  background: #ffffff !important;
+} */
